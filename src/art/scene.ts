@@ -375,7 +375,7 @@ export function buildGeo(L: Layout): Geo {
   const annots: Annot[] = L.portrait
     ? [
         {
-          text: "stasiunmu",
+          text: "lorem ipsum",
           x: lamp[0] + 170,
           y: lamp[1] - 176,
           rot: -0.07,
@@ -386,7 +386,7 @@ export function buildGeo(L: Layout): Geo {
           ],
         },
         {
-          text: "perak, tentu saja",
+          text: "dolor sit amet",
           x: star[0] + 250,
           y: star[1] + 62,
           rot: 0.05,
@@ -397,7 +397,7 @@ export function buildGeo(L: Layout): Geo {
           ],
         },
         {
-          text: "kotaku, ternyata sebelahan",
+          text: "consectetur adipiscing",
           x: 0.725 * W,
           y: 0.805 * H,
           rot: -0.035,
@@ -410,7 +410,7 @@ export function buildGeo(L: Layout): Geo {
       ]
     : [
         {
-          text: "stasiunmu",
+          text: "lorem ipsum",
           x: lamp[0] + 128,
           y: lamp[1] - 118,
           rot: -0.07,
@@ -421,7 +421,7 @@ export function buildGeo(L: Layout): Geo {
           ],
         },
         {
-          text: "perak, tentu saja",
+          text: "dolor sit amet",
           x: star[0] + 218,
           y: star[1] - 34,
           rot: -0.05,
@@ -432,7 +432,7 @@ export function buildGeo(L: Layout): Geo {
           ],
         },
         {
-          text: "kotaku, ternyata sebelahan",
+          text: "consectetur adipiscing",
           x: 0.815 * W,
           y: 0.535 * H,
           rot: -0.03,

@@ -11,21 +11,21 @@ if (typeof FontFace !== "undefined" && ![...document.fonts].some((f) => f.family
 
 /** Ubah isi surat di sini. Semua teks di bawah lukisan diambil dari objek ini. */
 const LETTER = {
-  eyebrow: "Sepucuk surat kecil",
-  titleStart: "Hai, kamu yang di ",
-  titleMark: "kereta",
-  titleEnd: " itu",
+  eyebrow: "Lorem ipsum dolor sit amet",
+  titleStart: "Lorem ipsum dolor ",
+  titleMark: "sit amet",
+  titleEnd: ", consectetur adipiscing elit.",
   paragraphs: [
-    "Maaf ya, aku tiba-tiba muncul begini. Maaf juga kalau terasa lancang. Aku sempat mencari tahu tentang kamu, padahal waktu itu kita belum sempat kenalan.",
-    "Perjalanannya lima jam, tapi kita cuma mengobrol sekitar satu jam. Anehnya, obrolan itu masih teringat sampai sekarang. Kamu yang menyapa duluan dan bertanya aku semester berapa. Setelah itu, semuanya mengalir begitu saja.",
-    "Kamu rendah hati, ceria, dan hangat. Saking nyamannya, aku tidak sadar kamu sudah sampai di stasiunmu.",
-    "Selamat ya untuk medali perakmu. Lomba yang kamu ceritakan di kereta ternyata benar-benar kamu menangkan.",
-    "Apa pun yang sedang kamu perjuangkan, semoga tetap jalan. Kalau ada kemauan, pasti ada jalan. Kalau sesekali capek, tidak apa-apa. Ini hidup pertama untuk semua orang.",
-    "Terus jalani apa yang sedang kamu kerjakan. Semangat!",
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.",
+    "Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.",
+    "Lorem ipsum dolor sit amet. Consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
   ],
-  note: "ini untuk merayakan kamu",
-  closing: "Kamu selalu bisa mulai lagi, seperti matahari yang terbit setiap pagi.",
-  sign: "Dari orang yang duduk di sebelahmu waktu itu. Yang katamu kelihatan seperti sudah kerja.",
+  note: "lorem ipsum",
+  closing: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  sign: "Lorem ipsum dolor sit amet.",
 }
 
 /** Hand-drawn underline, like a quick pen stroke under one word. */
