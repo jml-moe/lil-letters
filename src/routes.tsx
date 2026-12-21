@@ -40,7 +40,7 @@ export const router = createHashRouter([
       { path: 'test', Component: TestPage },
       {
         // Loaded only when someone opens this tab: the drawing code and its font stay out of the other pages.
-        path: 'untukmu',
+        path: 'special',
         lazy: async () => ({ Component: (await import('./pages/UntukmuPage')).default }),
       },
       { path: '*', Component: NotFound },

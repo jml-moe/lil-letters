@@ -122,12 +122,12 @@ const TABS = [
     ),
   },
   {
-    value: "/untukmu",
+    value: "/special",
     className: TAB_CLASS,
     label: (
       <span className="flex min-w-0 items-center justify-center gap-1 sm:gap-1.5">
         <SunIcon />
-        Untukmu
+        Special
       </span>
     ),
   },

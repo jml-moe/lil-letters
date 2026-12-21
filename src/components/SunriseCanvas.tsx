@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import { type Canvas, ctx2d, makeCanvas } from "../art/brushes"
-import { LOOP, STILL_T, drawMotion } from "../art/motion"
+import { STILL_T, drawMotion } from "../art/motion"
 import { bakeFrame, bakeTop, buildGeo, drawNotes, makeLayout } from "../art/scene"
 import type { BakeRequest, BakeResult } from "../art/bake.worker"
 
@@ -180,19 +180,26 @@ export default function SunriseCanvas() {
   }, [portrait])
 
   return (
-    <div
-      ref={frameRef}
-      className="sunrise-frame relative mx-auto overflow-hidden rounded-[6px] bg-[#f3ead8] shadow-[0_1px_0_rgba(255,255,255,0.7)_inset,0_18px_40px_-18px_rgba(60,36,24,0.45),0_2px_6px_rgba(60,36,24,0.18)]"
-      data-layout={portrait ? "portrait" : "landscape"}
-    >
-      <canvas
-        ref={canvasRef}
-        role="img"
-        aria-label="Lukisan krayon: senja di atas dua kota kecil yang bersebelahan. Sebuah kereta berhenti di stasiun, dan satu bintang perak bersinar di langit."
-        className="block h-full w-full transition-opacity duration-700"
-        style={{ opacity: ready ? 1 : 0 }}
-      />
-      <span className="sr-only">Satu putaran animasi berlangsung {LOOP} detik.</span>
+    <div className="w-full">
+      {!ready && (
+        <p role="status" className="mb-3 text-center text-sm text-[#8b6d5f]">
+          wait a second
+        </p>
+      )}
+      <div
+        ref={frameRef}
+        className="sunrise-frame relative mx-auto overflow-hidden rounded-[6px] bg-[#f3ead8] shadow-[0_1px_0_rgba(255,255,255,0.7)_inset,0_18px_40px_-18px_rgba(60,36,24,0.45),0_2px_6px_rgba(60,36,24,0.18)]"
+        data-layout={portrait ? "portrait" : "landscape"}
+      >
+        <canvas
+          ref={canvasRef}
+          role="img"
+          aria-label="Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+          className="block h-full w-full transition-opacity duration-700"
+          style={{ opacity: ready ? 1 : 0 }}
+        />
+        <span className="sr-only">Lorem ipsum dolor sit amet.</span>
+      </div>
     </div>
   )
 }
